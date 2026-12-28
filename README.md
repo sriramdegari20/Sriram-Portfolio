@@ -72,7 +72,7 @@ I'm passionate about transforming raw data into meaningful insights and building
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: [Sriram Degari](https://www.linkedin.com/in/sriram-degari-b7272633a)
+- 💼 LinkedIn: [Sriram Degari](https://www.linkedin.com/in/sriramdegari/)
 - 🐙 GitHub: [sriramdegari20](https://github.com/sriramdegari20)
 
 ---
